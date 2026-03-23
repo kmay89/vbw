@@ -40,7 +40,7 @@ sha3    = "0.11.0-rc.7"  # SHA-3 hash family (same version tree as PQC crates)
 
 # Crypto utilities for PQC hybrid composition
 hkdf    = "0.12"                                    # HKDF key derivation for hybrid KEM
-hmac    = "0.12"                                    # HMAC (required by HKDF)
+hmac    = "0.13"                                    # HMAC (required by HKDF)
 subtle  = "2"                                       # Constant-time comparisons
 zeroize = { version = "1", features = ["derive"] }  # Zeroing sensitive memory
 
